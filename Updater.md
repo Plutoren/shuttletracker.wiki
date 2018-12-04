@@ -1,0 +1,3 @@
+Shuttle Tracker uses iTrak to request data on the current locations of shuttles from onboard GPS devices. Shuttle Tracker requests updates from iTrak every 3 seconds by default but iTrak does not update itself based on time alone but rather on a variety of factors including heading change and distance traveled, meaning shuttle locations will not always change when an update is requested.
+
+The code for updater can be seen [here](https://github.com/wtg/shuttletracker/blob/master/updater/updater.go)
