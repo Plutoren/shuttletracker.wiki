@@ -1,4 +1,4 @@
-Welcome to the shuttletracker wiki!
+Welcome to the Shuttletracker Wiki.
 
 Shuttle Tracker is an RPI RCOS project that tracks and displays campus shuttles.
 
