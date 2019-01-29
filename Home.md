@@ -7,7 +7,7 @@ The live version of Shuttle Tracker can be seen [here](shuttles.rpi.edu).
 ## Index
 
 ### Front End
-[Admin Panel](2)
+[Admin Panel](Admin-Panel)
 
 
 ### Back End
