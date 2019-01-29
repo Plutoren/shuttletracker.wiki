@@ -51,6 +51,16 @@ Once a route is created it can be seen at the top of the routes page and its sch
 
 # Stops
 
+A stop is a location where a shuttle will stop along its route to let people off and on.
+
+Stops can be added from the admin panel simply by clicking on the map where the stop should be located.
+A stop also has a name and description to help people identify it.
+
+Once a stop is submitted, it still needs to be edited further before it is active.
+The stops will be listed at the top of the stops panel and can be updated to include which route they are for and if they are currently enabled.
+
+Once enabled a stop will appear on the shuttle tracker home page.
+
 
 # Vehicles
 
