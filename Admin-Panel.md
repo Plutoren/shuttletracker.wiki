@@ -66,6 +66,6 @@ Once enabled a stop will appear on the shuttle tracker home page.
 
 RPI's shuttle's are equipped with iTrak GPS trackers that allow the Shuttle Tracker app to track specific vehicles in live time.
 
-Each shuttle has an ID that corresponds with its GPS tracker. The current list of vehicles from the live version of shuttle tracker can be found [here[(shuttles.rpi.edu/vehicles). From here you can find the current shuttles and their tracking IDs.
+Each shuttle has an ID that corresponds with its GPS tracker. The current list of vehicles from the live version of shuttle tracker can be found [here](https://shuttles.rpi.edu/vehicles). From here you can find the current shuttles and their tracking IDs.
 
 You can add new vehicles from the Vehicles panel. A vehicle requires a tracker ID, name, and if the vehicle is enabled or not. Once added the application will request information on the tracker ID you provided and the vehicle will then appear on the map if the data it is available.
