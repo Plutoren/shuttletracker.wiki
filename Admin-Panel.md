@@ -74,7 +74,7 @@ You can add new vehicles from the Vehicles panel. A vehicle requires a tracker I
 
 # Messages
 
-The message panel allows admins to create a notification that will appear directly on the home page. For example this notification can be used to inform users of an outage, or a temporary route change due to weather.
+The Messages panel allows admins to create a notification that will appear directly on the home page. For example this notification can be used to inform users of an outage, or a temporary route change due to weather.
 
 The message can be edited from the Messages panel. All that is needed is a message and if the message should be enabled or not. 
 
