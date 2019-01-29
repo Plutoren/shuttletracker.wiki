@@ -12,7 +12,7 @@ A route also needs a name, description, color, width, and if the route is enable
 #### Description:
 > A short description of the route.
 
-#### Color.
+#### Color:
 > A Hex-triplet color code which will be the color of the line when the route is active.
 
 #### Enabled:
@@ -24,4 +24,8 @@ A route also needs a name, description, color, width, and if the route is enable
 ![Route Details](https://i.gyazo.com/31ac161a5a7536920a3b4d0f7a7e3b2f.png)
 
 
-A route can also be copied from an existing Shuttle Tracker route by pasting its Json format into the text-field at the bottom of the routes page. Once a route is submitted it can be seen on the Shuttle Tracker home page. Existing routes can be edited and deleted from the routes admin panel as well.
+A route can also be copied from an existing Shuttle Tracker route by pasting its Json format into the text-field at the bottom of the routes page. Once a route is submitted it can be seen on the Shuttle Tracker home page. Existing routes can be deleted from the routes admin panel as well.
+
+### Schedules
+
+Once a route is created it can be seen at the top of the routes page and its schedule can be edited.  
