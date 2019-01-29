@@ -32,7 +32,7 @@ A route also needs a name, description, color, width, and if the route is enable
 > A short description of the route.
 
 #### Color:
-> A Hex-triplet color code which will be the color of the line when the route is active.
+> A [hex triplet](https://en.wikipedia.org/wiki/Web_colors#Hex_triplet) color code which will be the color of the line when the route is active.
 
 #### Enabled:
 > If this route is enabled currently.
