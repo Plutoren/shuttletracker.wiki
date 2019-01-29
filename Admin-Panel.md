@@ -10,6 +10,8 @@ Shuttle Tracker has a very dynamic way for administrators to create instances of
 
 [Vehicles](#Vehicles)
 
+[Messages](#Messages)
+
 # Authentication
 
 Shuttle Tracker currently uses RPI’s student information system (SIS) to verify administrators. An administrator’s RCS ID (RPI Student ID) must first be added to the application on the backend before they are able to login to the admin page. If a user’s RCS ID is listed as an admin and the user logs in through SIS with a valid admin ID, then they will be able to access the admin panel. Shuttle Tracker does not store any user passwords in this way. 
@@ -69,3 +71,15 @@ RPI's shuttle's are equipped with iTrak GPS trackers that allow the Shuttle Trac
 Each shuttle has an ID that corresponds with its GPS tracker. The current list of vehicles from the live version of shuttle tracker can be found [here](https://shuttles.rpi.edu/vehicles). From here you can find the current shuttles and their tracking IDs.
 
 You can add new vehicles from the Vehicles panel. A vehicle requires a tracker ID, name, and if the vehicle is enabled or not. Once added the application will request information on the tracker ID you provided and the vehicle will then appear on the map if the data it is available.
+
+# Messages
+
+The message panel allows admins to create a notification that will appear directly on the home page. For example this notification can be used to inform users of an outage, or a temporary route change due to weather.
+
+The message can be edited from the Messages panel. All that is needed is a message and if the message should be enabled or not. 
+
+![Example Notification](https://i.gyazo.com/abe8e88104394f6176437c226e6eee8c.png)
+
+
+
+
