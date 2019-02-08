@@ -1,5 +1,3 @@
-# Setup Guide
-
 To run Shuttle Tracker on your local machine follow the instructions below.
 
 
