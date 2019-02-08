@@ -4,7 +4,7 @@ To run Shuttle Tracker on your local machine follow the instructions below.
 
 
 ## Index
-[Linux](##Linux-Setup)
+[Linux](#Linux-Setup)
 
 ## Linux Setup
 
