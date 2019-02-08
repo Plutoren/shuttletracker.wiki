@@ -4,8 +4,9 @@ To run Shuttle Tracker on your local machine follow the instructions below.
 
 
 ## Index
+[Linux](##Linux-Setup)
 
-## Setting up
+## Linux Setup
 
 1. [Install Go](https://golang.org/doc/install). Shuttle Tracker targets Go 1.7 and newer, but we recommend using the latest Go stable release.
 2. Ensure your `$GOPATH` is set correctly, and `$GOPATH/bin` is in your `$PATH`
