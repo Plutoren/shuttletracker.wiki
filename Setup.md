@@ -4,7 +4,13 @@ To run Shuttle Tracker on your local machine follow the instructions below.
 
 
 ## Index
-[Linux](#Linux-Setup)
+[Linux Setup Guide](#Linux-Setup)
+
+[Windows Setup Guide](#Windows-Setup)
+
+[Configuration](#Configuration)
+
+[Administrators](#Administrators)
 
 ## Linux Setup
 
@@ -36,7 +42,7 @@ Shuttle Tracker needs configuration to run properly. The preferred method during
 
 `Updater.DataFeed`: API with tracking information from iTrak. For RPI, this is a unique API URL that we can get data from. It's private, and a Shuttle Tracker developer can provide it to you if necessary. However, by default, Shuttle Tracker will reach out to the instance running at shuttles.rpi.edu to piggyback off of its data feed. This means that most developers will not have to configure this key.
 
-### Environment variables
+#### Environment variables
 
 Most keys can be overridden with environment variables. The variables names usually take the format `PACKAGE_KEY`. For example, overriding the iTRAK updater's update interval could be done with a variable named `UPDATER_UPDATEINTERVAL`.
 
@@ -48,7 +54,7 @@ The database URL is a special case. Following the above convention, it can be se
 
 The admin interface (at `/admin`) is only accessible to users who have been added as administrators. There is a command-line utility to do this: `shuttletracker admins`. It has two flags: `--add RCS_ID` and `--remove RCS_ID`. Replace `RCS_ID` with a valid RCS ID.
 
-### Example usage
+#### Example usage
 
 ```
 > ./shuttletracker admins
@@ -66,8 +72,7 @@ Removed lyonj4.
 kochms
 ```
 
-## Setting up (Windows)
-
+## Windows Setup
 1. Uninstall any older version of Go that may be on your computer. [Click here](https://golang.org/doc/install#uninstall) for a guide on uninstalling Go.  
 2. [Download Go](https://golang.org/dl/). Shuttle Tracker targets Go version 1.7 and newer, but we recommend using the latest stable release of Go.  
 
