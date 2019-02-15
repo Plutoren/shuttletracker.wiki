@@ -1,6 +1,5 @@
 # About
 
-About the Shuttle Tracker
 The Shuttle Tracker is [open source](https://github.com/wtg/shuttletracker) and maintained by the [Web Technologies Group](https://webtech.union.rpi.edu/) of the Rensselaer Union Student Senate for the benefit of the student body. It is also an active [RCOS](https://rcos.io/) project, and dozens of students have contributed to it through RCOS in previous semesters.
 
 # Live Version
