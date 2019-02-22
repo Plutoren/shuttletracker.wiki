@@ -3,3 +3,4 @@
 * [Setup](setup-guide)
 * [Admin Panel](admin-panel)
 * [Docs](docs)
+ * [Types](types)
