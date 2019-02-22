@@ -1,5 +1,5 @@
 * [Home](../wiki/)
 * [About](about)
 * [Setup](setup-guide)
-* [Admin Panel](admin)
+* [Admin Panel](admin-panel)
 * [Docs](docs)
