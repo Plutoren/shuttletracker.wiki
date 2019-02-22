@@ -1,3 +1,3 @@
 # Quick Navigation
 
-* [Types](docs/types)
+* [Types](types)
