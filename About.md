@@ -8,6 +8,4 @@ The live version of Shuttle Tracker can be seen [here](https://shuttles.rpi.edu/
 
 # How it works
 
-The shuttles at RPI are equip with iTrak GPS trackers. The trackers update the iTrak api when a shuttle moves a certain distance or has a significant change in direction. The Shuttle Tracker application pulls the iTrak data every 3 seconds by default.
-
-The code for the updater can be seen [here](https://github.com/wtg/shuttletracker/blob/master/updater/updater.go).
+The shuttles at RPI are equip with iTrak GPS trackers. The trackers update the iTrak api when a shuttle moves a certain distance or has a significant change in direction. The Shuttle Tracker application pulls the iTrak data constantly and uses this data to display where the shuttles are.
