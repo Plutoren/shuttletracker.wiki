@@ -25,4 +25,4 @@ By clicking on a shuttle you can view various information on the shuttle such as
 #### Map
 The Map can be dragged around to view, or zoom in on different sections.
 
-![Map Example](https://i.gyazo.com/e3541ead06ebd173a457e783fabc47a1.gif)
+![Map Example](https://i.gyazo.com/4861cbc8dafce25e97c5918f32e0eda1.gif)
