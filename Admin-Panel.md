@@ -55,6 +55,8 @@ Once a route is created it can be seen at the top of the routes page and its sch
 
 A stop is a location where a shuttle will stop along its route to let people off and on.
 
+![Stop Creation](https://i.gyazo.com/bcd94f8364f2420d1001bdf5dda58415.gif)
+
 Stops can be added from the admin panel simply by clicking on the map where the stop should be located.
 A stop also has a name and description to help people identify it.
 
