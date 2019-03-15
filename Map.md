@@ -21,3 +21,8 @@ By clicking on a shuttle you can view various information on the shuttle such as
 
 ![Shuttle Info](https://i.gyazo.com/c1561cde1349415c9f20cc3564f8ed99.png)
 
+
+#### Map
+The Map can be dragged around to view, or zoom in on different sections.
+
+![Map Example](https://i.gyazo.com/e3541ead06ebd173a457e783fabc47a1.gif)
