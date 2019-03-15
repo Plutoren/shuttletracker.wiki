@@ -2,7 +2,7 @@
 * [About](about)
 * [Setup](setup-guide)
 * [Front End](Front-End)
-    * [Homepage](Homepage)
+    * [Map](Map)
     * [Schedules](Schedules)
     * [Settings](Settings)
     * [Admin Panel](admin-panel)
