@@ -3,4 +3,4 @@ The Settings page allows the user to toggle certain features that may or may not
 
 The Settings page on the live version is located [here.](https://shuttles.rpi.edu/settings)
 
-![Settings](https://i.gyazo.com/79fb5f9155a142594cc18f1ab00e2c73.png)
+![Settings](https://user-images.githubusercontent.com/6248819/54638266-06549380-4a61-11e9-90e8-ecb0331b1757.png)
