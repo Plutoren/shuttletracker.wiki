@@ -1,4 +1,4 @@
-Shuttle Tracker has a very dynamic way for administrators to create instances of routes, stops, and vehicles for their application. By navigating to the Shuttle Tracker admin page for example localhost:8080/admin or shuttles.rpi.edu/admin, you will be able to edit the application’s routes stops and vehicles.
+> Shuttle Tracker has a very dynamic way for administrators to create instances of routes, stops, and vehicles for their application. By navigating to the Shuttle Tracker admin page for example localhost:8080/admin or shuttles.rpi.edu/admin, you will be able to edit the application’s routes stops and vehicles.
 
 # Index
 
@@ -14,16 +14,16 @@ Shuttle Tracker has a very dynamic way for administrators to create instances of
 
 # Authentication
 
-Shuttle Tracker currently uses RPI’s student information system (SIS) to verify administrators. An administrator’s RCS ID (RPI Student ID) must first be added to the application on the backend before they are able to login to the admin page. If a user’s RCS ID is listed as an admin and the user logs in through SIS with a valid admin ID, then they will be able to access the admin panel. Shuttle Tracker does not store any user passwords in this way. 
+> Shuttle Tracker currently uses RPI’s student information system (SIS) to verify administrators. An administrator’s RCS ID (RPI Student ID) must first be added to the application on the backend before they are able to login to the admin page. If a user’s RCS ID is listed as an admin and the user logs in through SIS with a valid admin ID, then they will be able to access the admin panel. Shuttle Tracker does not store any user passwords in this way. For more details on how to add administrators to your application see the [Setup Guide](setup-guide#Administrators).
 
 
 # Routes
 
 Through the [admin panel]() admins can create new routes by clicking on the map where the route goes. 
-![Route Creation](https://i.gyazo.com/c766ea6cea9e07513267b791a4c85b17.gif)
+![Route Creation](https://user-images.githubusercontent.com/6248819/54636061-ef5f7280-4a5b-11e9-9bbe-1645c578ff86.gif)
 
 
-A route also needs a name, description, color, width, and if the route is enabled or not. 
+A route also needs the following details:
 
 #### Name:
 > The Name of the route. 
@@ -40,10 +40,10 @@ A route also needs a name, description, color, width, and if the route is enable
 #### Width:
 > The number of pixels wide a route is on the map.
 
-![Route Details](https://i.gyazo.com/31ac161a5a7536920a3b4d0f7a7e3b2f.png)
+![Route Details](https://user-images.githubusercontent.com/6248819/54636116-10c05e80-4a5c-11e9-8613-450f6f79964f.png)
 
 
-A route can also be copied from an existing Shuttle Tracker route by pasting its Json format into the text-field at the bottom of the routes page. Once a route is submitted it can be seen on the Shuttle Tracker home page. Existing routes can be deleted from the routes admin panel as well.
+A route can also be copied from an existing Shuttle Tracker route by pasting its Json format into the text-field at the bottom of the routes creation page. Once a route is submitted it can be seen on the Shuttle Tracker home page. Existing routes can be deleted from the routes admin panel as well.
 
 ### Schedules
 
@@ -55,7 +55,7 @@ Once a route is created it can be seen at the top of the routes page and its sch
 
 A stop is a location where a shuttle will stop along its route to let people off and on.
 
-![Stop Creation](https://i.gyazo.com/bcd94f8364f2420d1001bdf5dda58415.gif)
+![Stop Creation](https://user-images.githubusercontent.com/6248819/54636161-23d32e80-4a5c-11e9-9784-753237ecdd2c.gif)
 
 Stops can be added from the admin panel simply by clicking on the map where the stop should be located.
 A stop also has a name and description to help people identify it.
@@ -80,7 +80,7 @@ The Messages panel allows admins to create a notification that will appear direc
 
 The message can be edited from the Messages panel. All that is needed is a message and if the message should be enabled or not. 
 
-![Example Notification](https://i.gyazo.com/abe8e88104394f6176437c226e6eee8c.png)
+![Example Notification](https://user-images.githubusercontent.com/6248819/54636176-38172b80-4a5c-11e9-9fd1-62b27b2add58.png)
 
 
 
