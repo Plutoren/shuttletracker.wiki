@@ -29,3 +29,10 @@ Shuttle Tracker has many functions that interface with postgres to add and remov
 Shuttle Tracker updater retrieves information from the iTRAK data feed.
 
 [Shuttle Tracker Updater](https://godoc.org/github.com/wtg/shuttletracker/updater)
+
+# Docs
+
+## ETA
+Shuttle Tracker handles expected time of arrival by calculating the time, in minutes, that it will take a shuttle to arrive at the nearest stop to a user. It informs the user of the upcoming arrival time.
+
+[ETA Github](https://github.com/wtg/shuttletracker/blob/master/eta/eta.go)
