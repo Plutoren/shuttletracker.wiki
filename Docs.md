@@ -36,3 +36,7 @@ Shuttle Tracker updater retrieves information from the iTRAK data feed.
 Shuttle Tracker handles expected time of arrival by calculating the time, in minutes, that it will take a shuttle to arrive at the nearest stop to a user. It informs the user of the upcoming arrival time.
 
 [ETA Github](https://github.com/wtg/shuttletracker/blob/master/eta/eta.go)
+
+## Updater
+Updater is responsible for many aspects of the shuttle trackers front end. Updater pushes changes in vehicle location, etas, etc.
+[Updater](https://github.com/wtg/shuttletracker/blob/master/updater/updater.go)
