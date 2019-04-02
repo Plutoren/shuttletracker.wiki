@@ -21,6 +21,10 @@ Each stop is represented by a blue circle.
 
 ![Shuttle Info](https://user-images.githubusercontent.com/6248819/54635221-0ef59b80-4a5a-11e9-9bd8-41c7c67be4d9.png)
 
+#### ETA
+> Shuttle tracker will estimate when the next shuttle will arrive at the stop closest to you.
+
+![ETA Example](https://user-images.githubusercontent.com/6248819/55430143-505a7080-555b-11e9-9cb0-9736167f16d6.png)
 
 #### Map
 > The Map can be dragged around to view, or zoom in on different sections.
