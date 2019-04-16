@@ -39,4 +39,10 @@ Shuttle Tracker handles expected time of arrival by calculating the time, in min
 
 ## Updater
 Updater is responsible for many aspects of the shuttle trackers front end. Updater pushes changes in vehicle location, etas, etc.
+
 [Updater](https://github.com/wtg/shuttletracker/blob/master/updater/updater.go)
+
+## Auth
+Authentication for accessing the Shuttle Tracker Admin Panel. Authentication is handled through CAS and Shuttle Tracker checks if the authentication was valid or not, similar to a captcha. 
+
+[Auth](https://github.com/wtg/shuttletracker/tree/master/auth)
